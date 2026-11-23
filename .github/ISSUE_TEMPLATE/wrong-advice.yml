@@ -1,0 +1,50 @@
+name: Wrong advice
+description: Nocturnet said one thing, and the truth was something else.
+title: "[Wrong advice] "
+labels: ["wrong-advice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports are the most valuable thing you can send during Early Access. Please redact IP addresses, SSIDs and other devices' MAC addresses.
+  - type: input
+    id: version
+    attributes:
+      label: Nocturnet version
+      placeholder: "e.g. EA v0.9"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network type
+      multiple: true
+      options:
+        - Starlink
+        - Cable
+        - Fiber
+        - DSL
+        - Mesh Wi-Fi
+        - USB phone tether
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What Nocturnet said
+      description: Paste or describe the verdict / advice it gave.
+    validations:
+      required: true
+  - type: textarea
+    id: truth
+    attributes:
+      label: What was actually true
+      description: What was really going on, and how did you find out? (ISP confirmed outage, router reboot fixed it, etc.)
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Report file
+      description: Drag in the Finish & report output (redacted), if you have it.
