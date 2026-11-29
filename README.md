@@ -37,19 +37,19 @@ Found a bug or wrong advice? [Open an issue](https://github.com/EnderzFury/noctu
 
 ## Download
 
-**Live:** [Nocturnet Early Access v0.9.0-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.0-ea) (prerelease, unsigned portable ZIP).
+**Live:** [Nocturnet Early Access v0.9.1-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.1-ea) (prerelease, unsigned portable ZIP). Earlier build: [v0.9.0-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.0-ea).
 
 | | |
 |---|---|
-| Download | [Nocturnet-EA-v0.9-Windows-x64.zip](https://github.com/EnderzFury/nocturnet-releases/releases/download/v0.9.0-ea/Nocturnet-EA-v0.9-Windows-x64.zip) |
-| SHA-256 | `3ea0e647f23be1e34e789f9033a15399bf6356b60f8ee416defb6e91ee1b381b` |
+| Download | [Nocturnet-EA-v0.9.1-Windows-x64.zip](https://github.com/EnderzFury/nocturnet-releases/releases/download/v0.9.1-ea/Nocturnet-EA-v0.9.1-Windows-x64.zip) |
+| SHA-256 | `050623a087fe156c6b1a43bd39a91943c9bd0306007ad198fb92f774bbfab262` |
 | VirusTotal | _pending_ |
 | Requirements | Windows 11, x64 |
 
 Verify the hash in PowerShell before running:
 
 ```powershell
-Get-FileHash .\Nocturnet-EA-v0.9-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Nocturnet-EA-v0.9.1-Windows-x64.zip -Algorithm SHA256
 ```
 
 ## Feedback
