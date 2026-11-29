@@ -37,13 +37,13 @@ Found a bug or wrong advice? [Open an issue](https://github.com/EnderzFury/noctu
 
 ## Download
 
-> **Not released yet.** The first Early Access build is planned for late November 2026.
+**Live:** [Nocturnet Early Access v0.9.0-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.0-ea) (prerelease, unsigned portable ZIP).
 
 | | |
 |---|---|
-| Download | _TBD — will be attached to [Releases](https://github.com/EnderzFury/nocturnet-releases/releases)_ |
-| SHA-256 | `TBD` |
-| VirusTotal | _TBD_ |
+| Download | [Nocturnet-EA-v0.9-Windows-x64.zip](https://github.com/EnderzFury/nocturnet-releases/releases/download/v0.9.0-ea/Nocturnet-EA-v0.9-Windows-x64.zip) |
+| SHA-256 | `3ea0e647f23be1e34e789f9033a15399bf6356b60f8ee416defb6e91ee1b381b` |
+| VirusTotal | _pending_ |
 | Requirements | Windows 11, x64 |
 
 Verify the hash in PowerShell before running:
