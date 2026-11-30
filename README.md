@@ -6,6 +6,8 @@ Know whether it's your router, your mesh, or your ISP — with a report you can 
 
 > This repository hosts **release downloads, release notes, and the issue tracker only**. Source code is not published here.
 
+> **Notice — v0.9.1-ea temporarily withdrawn (November 30, 2026).** See [Download status](#download-status) below.
+
 ---
 
 ## ⚠️ Early Access — please read
@@ -35,22 +37,22 @@ Found a bug or wrong advice? [Open an issue](https://github.com/EnderzFury/noctu
 
 **Labs — coming after testing:** scheduled scans, device discovery, Starlink dish module, traffic tools. These are not in v0.9.
 
-## Download
+## Download status
 
-**Live:** [Nocturnet Early Access v0.9.1-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.1-ea) (prerelease, unsigned portable ZIP). Earlier build: [v0.9.0-ea](https://github.com/EnderzFury/nocturnet-releases/releases/tag/v0.9.0-ea).
+**No build is currently offered for download.**
+
+**Nocturnet Early Access v0.9.1-ea has been temporarily withdrawn.** A user-confirmed network modification capability (an ARP cache reset, available after a confirmation prompt) was found in the build. That conflicts with the documented read-only Early Access scope, so the release was withdrawn on November 30, 2026, pending a corrected build. This is a temporary withdrawal, not the end of Early Access.
+
+**If you downloaded v0.9.1-ea, please stop using it until a corrected release is published.** You can identify the affected build by its file name and hash:
 
 | | |
 |---|---|
-| Download | [Nocturnet-EA-v0.9.1-Windows-x64.zip](https://github.com/EnderzFury/nocturnet-releases/releases/download/v0.9.1-ea/Nocturnet-EA-v0.9.1-Windows-x64.zip) |
+| Affected file | `Nocturnet-EA-v0.9.1-Windows-x64.zip` |
 | SHA-256 | `050623a087fe156c6b1a43bd39a91943c9bd0306007ad198fb92f774bbfab262` |
-| VirusTotal | _pending_ |
-| Requirements | Windows 11, x64 |
 
-Verify the hash in PowerShell before running:
+The earlier v0.9.0-ea build is not recommended while its compliance with the read-only scope is being verified.
 
-```powershell
-Get-FileHash .\Nocturnet-EA-v0.9.1-Windows-x64.zip -Algorithm SHA256
-```
+A corrected release will be announced here after independent verification. Questions or reports: [open an issue](https://github.com/EnderzFury/nocturnet-releases/issues/new/choose).
 
 ## Feedback
 
