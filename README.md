@@ -2,7 +2,7 @@
 
 **Network ops toolkit for Starlink + mesh home networks. By Umbra Viscera.**
 
-Know whether it's your router, your mesh, or your ISP — with a report you can hand to support. Windows 11. Read-only. No telemetry.
+Know whether it's your router, your mesh, or your ISP — with a report you can hand to support. Windows 11. The corrected Early Access release is required to be read-only and to make no changes to your network settings. No telemetry.
 
 > This repository hosts **release downloads, release notes, and the issue tracker only**. Source code is not published here.
 
@@ -12,13 +12,11 @@ Know whether it's your router, your mesh, or your ISP — with a report you can 
 
 ## ⚠️ Early Access — please read
 
-Nocturnet is early software that has not been through formal QA. It observes your network and reports what it sees. It does not change your settings, does not scan other devices, and does not send data anywhere — there is no telemetry and no cloud upload.
+Nocturnet is early software that has not been through formal QA. The corrected Early Access release is required to be read-only and to make no changes to your network settings. It is intended to observe your network and report what it sees, not to scan other devices, and not to send data anywhere — there is no telemetry and no cloud upload.
 
 Results are advisory and can be wrong. Verify before acting on them or before contacting your ISP.
 
 **Windows 11 tested. Windows 10 and other versions are untested.**
-
-The download is **unsigned**, so Windows SmartScreen will warn you. Check the SHA-256 hash and the VirusTotal link below, then choose **More info → Run anyway** only if they match.
 
 Provided **"as is", without warranty of any kind**. All rights reserved — see [LICENSE](LICENSE).
 
