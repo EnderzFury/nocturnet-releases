@@ -6,7 +6,7 @@ Know whether it's your router, your mesh, or your ISP — with a report you can 
 
 > This repository hosts **release downloads, release notes, and the issue tracker only**. Source code is not published here.
 
-> **Notice — v0.9.1-ea temporarily withdrawn (November 30, 2026).** See [Download status](#download-status) below.
+> **Notice — v0.9.1-ea and v0.9.0-ea temporarily withdrawn (November 30, 2026).** See [Download status](#download-status) below.
 
 ---
 
@@ -48,7 +48,12 @@ Found a bug or wrong advice? [Open an issue](https://github.com/EnderzFury/noctu
 | Affected file | `Nocturnet-EA-v0.9.1-Windows-x64.zip` |
 | SHA-256 | `050623a087fe156c6b1a43bd39a91943c9bd0306007ad198fb92f774bbfab262` |
 
-The earlier v0.9.0-ea build is not recommended while its compliance with the read-only scope is being verified.
+**Nocturnet Early Access v0.9.0-ea has been temporarily withdrawn as a precaution pending independent qualification.** This precautionary withdrawal does not mean that v0.9.0-ea has the same defect as v0.9.1-ea. You can identify the withdrawn build by its file name and hash:
+
+| | |
+|---|---|
+| Affected file | `Nocturnet-EA-v0.9-Windows-x64.zip` |
+| SHA-256 | `3ea0e647f23be1e34e789f9033a15399bf6356b60f8ee416defb6e91ee1b381b` |
 
 A corrected release will be announced here after independent verification. Questions or reports: [open an issue](https://github.com/EnderzFury/nocturnet-releases/issues/new/choose).
 
